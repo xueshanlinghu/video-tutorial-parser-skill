@@ -1,0 +1,56 @@
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Generated outputs
+outputs/
+*.analysis/
+*.tmp/
+*.temp/
+
+# Local test media and sidecar files
+测试素材/
+*.mp4
+*.mov
+*.mkv
+*.avi
+*.webm
+*.wav
+*.mp3
+*.m4a
+*.aac
+*.ass
+*.srt
+*.vtt
+*.nfo
+
+# Extracted / generated image assets outside checked-in skill assets
+frame_*.jpg
+frame_*.jpeg
+frame_*.png
+audio/
+
+# Python cache and tooling
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.coverage
+htmlcov/
+
+# Logs
+*.log
+logs/
+
+# OS / editor noise
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
